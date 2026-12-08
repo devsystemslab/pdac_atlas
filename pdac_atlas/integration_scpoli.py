@@ -90,7 +90,8 @@ def run_scpoli(adata_all, unknow_cts, celltype_key):
         condition_key='batch',
         cell_type_keys=[celltype_key],
         embedding_dim=3,
-        hidden_layer_sizes=[int(np.sqrt(adata_all.shape[0]))]
+        hidden_layer_sizes=[int(np.sqrt(adata_all.shape[0]))],
+        recon_loss="mse"
     )
 
     scpoli_model.train(
