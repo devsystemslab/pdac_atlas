@@ -11,11 +11,10 @@ import matplotlib.pyplot as plt
 import scanpy as sc
 import anndata
 import scanpy.external as sce
-
 from scarches.models.scpoli import scPoli
 
 
-def umap_quan(adata, use_rep=None):
+def umap_locol(adata, use_rep=None):
     if use_rep==None:
         use_rep = 'X'
         model = umap.UMAP(n_neighbors=5, random_state=1, min_dist=0.1).fit(adata.X)
